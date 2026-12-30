@@ -15,3 +15,4 @@ namespace TaskTracker.App.Models
         Critical = 3
     }
 }
+
